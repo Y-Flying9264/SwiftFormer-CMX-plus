@@ -2,7 +2,7 @@
 
 A lightweight RGB-X semantic segmentation framework with a SwiftFormer backbone, featuring pixel-wise Attention Gates (AG) and confidence-aware Feature Rectification (FRM+).
 
-![Framework](assets/.Frameworkpng)
+![Framework](Framework.png)
 
 ---
 
